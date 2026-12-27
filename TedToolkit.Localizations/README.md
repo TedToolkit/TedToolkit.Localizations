@@ -109,4 +109,4 @@ The source generator reads all `Localization*.json` files at compile time and pr
 
 ## License
 
-LGPL-3.0. See [COPYING](https://github.com/TedToolkit/TedToolkit.Localizations/blob/development/COPYING) and [COPYING.LESSER](https://github.com/TedToolkit/TedToolkit.Localizations/blob/development/COPYING.LESSER) for details.
+MIT. See [LICENSE](../LICENSE) for details.
