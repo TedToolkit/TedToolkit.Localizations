@@ -8,8 +8,9 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <Title>Localizations</Title>
-    <Description>Make some localizations.</Description>
+    <Title>TedToolkit.Localizations</Title>
+    <Description>Compile-time .NET localization framework that generates strongly typed C# APIs from JSON translation files via a Roslyn incremental source generator.</Description>
+    <PackageTags>localization;i18n;json;source-generator;roslyn;aot</PackageTags>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
 
