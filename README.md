@@ -1,7 +1,7 @@
 # TedToolkit.Localizations
 
 [![NuGet](https://img.shields.io/nuget/v/TedToolkit.Localizations)](https://www.nuget.org/packages/TedToolkit.Localizations)
-[![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](COPYING.LESSER)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A compile-time localization framework for .NET. Define translations in JSON, get strongly-typed C# code generated via a Roslyn incremental source generator — no runtime reflection, no magic strings.
 
@@ -99,4 +99,4 @@ dotnet build
 
 ## License
 
-LGPL-3.0 — see [COPYING](COPYING) and [COPYING.LESSER](COPYING.LESSER).
+MIT.
